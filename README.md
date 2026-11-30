@@ -15,6 +15,21 @@ NoteForge AI is an offline-first Python desktop application designed to help stu
 - **Score Tracking:** Review quiz performance and answers.
 - **Offline Processing:** Core document processing and study features run locally.
 
+## 🖥️ Application Screenshots
+
+### 1. Home – Study Workspace
+![NoteForge AI Home](assets/screenshots/home.png)
+
+### 2. Detailed Study Cards
+![Detailed Study Cards](assets/screenshots/StudyCards.png)
+
+### 3. Quick Revision
+![Quick Revision](assets/screenshots/quickrevision.png)
+
+### 4. Interactive MCQ Quiz
+![Quiz Mode](assets/screenshots/quiz.png)
+
+
 ## 🛠️ Technology Stack
 
 | Technology | Purpose |
@@ -26,6 +41,7 @@ NoteForge AI is an offline-first Python desktop application designed to help stu
 | Scikit-learn | TF-IDF-based text analysis |
 | NLTK | Natural Language Processing utilities |
 | Regular Expressions | Text and definition pattern extraction |
+
 
 ## 📁 Project Structure
 
